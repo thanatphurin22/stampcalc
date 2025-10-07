@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ระบบคำนวณแสตมป์ 7-Eleven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo-container">
+        <div class="seven-eleven-logo">
+            <span class="seven">7</span>
+            <span class="eleven">ELEVEn</span>
+        </div>
+    </div>
+    <h1>ระบบคำนวณเปอร์เซ็นต์การแจกแสตมป์</h1>
+    <form id="stampForm">
+        <label>จำนวนแสตมป์ 1 บาท: <input type="number" id="stamp1" required></label><br>
+        <label>จำนวนแสตมป์ 3 บาท: <input type="number" id="stamp3" required></label><br>
+        <label>จำนวน M-Stamp: <input type="number" id="mStamp" required></label><br>
+        <label>ยอดขายรวม (บาท): <input type="number" id="sales" required></label><br>
+        <button type="submit">คำนวณ</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
